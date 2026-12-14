@@ -82,13 +82,13 @@ script:
     - hugo
 ```
 
-Note: The version of Hugo listed above was the latest stable version upon writing this post. To identify the latest version when you're configuring this I recommend you go [here](https://github.com/gohugoio/hugo/releases/).
+Note: The version of Hugo listed above was the latest stable version upon writing this post. To identify the latest version when you're configuring this, consult the [Hugo release list](https://github.com/gohugoio/hugo/releases/).
 
 ### 3. Deployment of website to hosted S3 storage
 
 When I was researching the method to accomplish this feature was when my eyes opened up to how robust Travis-CI is with what they offer pre-packaged with the tool for free.
 
-The [Travis-CI Deployment Documentation](https://docs.travis-ci.com/user/deployment) speaks for itself. For this feature, I used the documentation found [here](https://docs.travis-ci.com/user/deployment/s3/).
+The [Travis-CI Deployment Documentation](https://docs.travis-ci.com/user/deployment) speaks for itself. For this feature, I used the [Travis-CI Amazon S3 deployment documentation](https://docs.travis-ci.com/user/deployment/s3/).
 
 To set this up, we'll have additional steps in the Travis-CI Web UI and the AWS IAM Console.
 

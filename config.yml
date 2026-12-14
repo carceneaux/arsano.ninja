@@ -1,7 +1,7 @@
 baseurl: "https://www.arsano.ninja/"
 title: "A Journey in Automating the Datacenter"
 theme: "ghostwriter"
-languageCode: "en-us"
+locale: "en-us"
 copyright: "Chris Arceneaux"
 googleAnalytics: "UA-142508042-1"
 disqusShortname: "arsano-ninja"
@@ -27,26 +27,24 @@ privacy:
     respectDoNotTrack: true
     useSessionStorage: false
 
-author:
-  name: "Chris Arceneaux"
-  profile: "https://www.arsano.ninja/page/about/"
-
 taxonomies:
   tag: "tags"
 
 params:
+  author:
+    name: "Chris Arceneaux"
+    profile: "https://www.arsano.ninja/page/about/"
   mainSections:
     - post
   intro: true
   headline: ""
   description: "Focused on Automation & Virtualization"
   github: "https://github.com/carceneaux"
-  gitlab: "https://gitlab.com/carceneaux"
   linkedin: "https://linkedin.com/in/chris-arceneaux-8903047/"
-  twitter: "https://twitter.com/chris_arceneaux"
   email: "carcenea@gmail.com"
   opengraph: true
-  shareTwitter: true
+  rss: true
+  shareTwitter: false
   shareFacebook: false
   shareGooglePlus: false
   shareLinkedIn: true
@@ -61,7 +59,7 @@ params:
   fathomSiteId: ""
 
 permalinks:
-  post: "/:year/:month/:day/:filename/"
+  post: "/:year/:month/:day/:contentbasename/"
 
 menu:
   main:
