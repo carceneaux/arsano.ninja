@@ -11,23 +11,30 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7.0.1
         with:
           submodules: true
+          fetch-depth: 0
 
       - name: Markdown lint
-        uses: articulate/actions-markdownlint@v1
+        uses: articulate/actions-markdownlint@v1.1.0
         with:
           config: .markdownlint.json
           files: 'content/'
 
+      - name: Setup Hugo
+        uses: peaceiris/actions-hugo@v3.3.0
+        with:
+          hugo-version: '0.172.3'
+
+      - name: Build test site
+        run: hugo --minify --config test.yml
+
       - name: Deploy test site to GitHub Pages
-        if: success()
-        uses: benmatselby/hugo-deploy-gh-pages@master
-        env:
-          HUGO_VERSION: 0.172.3
-          TARGET_REPO: carceneaux/carceneaux.github.io
-          TARGET_BRANCH: master
-          TOKEN: ${{ secrets.TOKEN }}
-          HUGO_ARGS: '--config=test.yml'
-          CNAME: test.arsano.ninja
+        uses: peaceiris/actions-gh-pages@v4.1.0
+        with:
+          personal_token: ${{ secrets.TOKEN }}
+          external_repository: carceneaux/carceneaux.github.io
+          publish_branch: master
+          publish_dir: ./public
+          cname: test.arsano.ninja
