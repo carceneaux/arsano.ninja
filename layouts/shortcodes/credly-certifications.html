@@ -1,0 +1,15 @@
+{{- $profileURL := .Site.Params.credly -}}
+{{- $feed := hugo.Data.credly_certifications -}}
+{{- if not $feed -}}
+    {{- errorf "Credly certifications are missing; run scripts/fetch-credly-certifications.sh before building" -}}
+{{- end -}}
+<ul class="credly-certifications">
+    {{- range sort $feed.data "issued_at_date" "desc" -}}
+        {{- if and .public (eq .state "accepted") -}}
+            <li>
+                <a href="https://www.credly.com/badges/{{ .id }}">{{ .badge_template.name }}</a>
+                {{- with .issuer.entities }} — {{ (index . 0).entity.name }}{{ end -}}
+            </li>
+        {{- end -}}
+    {{- end -}}
+</ul>

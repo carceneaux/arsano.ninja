@@ -5,15 +5,12 @@ author = "Chris Arceneaux"
 description = ""
 +++
 
-![Picture of Chris Arceneaux]({{< siteurl >}}images/chris-bowtie.jpg)
+{{< gravatar-image >}}
 
-Chris Arceneaux is a developer with over 15 years experience in datacenter infrastructure administration and automation. He's worked in multiple areas in the field from Healthcare to Service Provider so he understands the challenges on both sides of the fence. Above all, *he LOVES automation*!
+Chris Arceneaux is a Senior Solutions Architect for the Veeam Cloud & Service Provider (VCSP) engineering team in North America, with a focus on automation and orchestration. He brings more than 20 years of experience managing and automating enterprise-scale data centers and uses that experience to help Veeam partners develop custom integrations with Veeam APIs.
 
-Outside of work, he enjoys spending time with his family, traveling, and, of course, learning the latest automation technologies.
+Chris is a Veeam Certified Engineer and Architect and has earned numerous technical certifications. Outside of work, he enjoys spending time with his family, traveling, and learning the latest automation technologies.
 
-![VMware Certs, AWS Certified Developer & CCNA]({{< siteurl >}}images/other-certs.png)
+## Certifications
 
-For a complete list of Chris's certifications, see his LinkedIn profile below:
-
-<!-- markdownlint-disable-next-line MD034 -->
-{{< linkedin-profile id="http://www.linkedin.com/in/chris-arceneaux-8903047" >}}
+{{< credly-certifications >}}
