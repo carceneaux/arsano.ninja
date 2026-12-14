@@ -32,7 +32,7 @@ Truthfully, though, I accomplished two things researching and writing this post:
 
 [GitHub Pages](https://pages.github.com/) is a free service that allows static HTML website hosting, including the ability to support custom domains. The static HTML for the website is stored in a GitHub repository of your choosing.
 
-It's important to note that there are 2 different types of GitHub Pages Sites - *User/Organization* and *Project*. I won't go into the specifics on the differences between these sites but you can find that information [here](https://help.github.com/articles/user-organization-and-project-pages/). For this guide, we'll be using a GitHub Pages **User** site.
+It's important to note that there are 2 different types of GitHub Pages Sites - *User/Organization* and *Project*. I won't go into the specifics on the differences between these sites, but GitHub documents the [User, Organization, and Project Pages differences](https://help.github.com/articles/user-organization-and-project-pages/). For this guide, we'll be using a GitHub Pages **User** site.
 
 ## [Prerequisites for following the instructions below]
 
@@ -99,7 +99,7 @@ While I'm going to focus on the configuration and code needed to accomplish this
 * In the [Travis-CI Web UI](https://travis-ci.org/), edit the **Settings** for the GitHub repo with your Hugo source files.
 * Add the following environment variable using this *exact* name:
   * **GITHUB_TOKEN**
-    * You create a GitHub Personal Access token [here](https://github.com/settings/tokens).
+    * You can [create a GitHub Personal Access token](https://github.com/settings/tokens).
 
 Note: Make sure to leave the Travis-CI environment variable on its default value for *Display value in build log*. ***NEVER*** display your GitHub personal access token on the internet.
 

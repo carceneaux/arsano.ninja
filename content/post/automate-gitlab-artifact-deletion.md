@@ -32,9 +32,9 @@ The [GitLab default policy for artifact expiration](https://docs.gitlab.com/ee/u
 
 [GitLab Documentation on default artifact expiration.](https://docs.gitlab.com/ee/user/admin_area/settings/continuous_integration.html#default-artifacts-expiration-core-only)
 
-| **Setting** | **GitLab.com** | **On-Prem GitLab Versions** |
-|---|---|---|
-| Artifacts [expiry time](https://docs.gitlab.com/ee/ci/yaml/README.html#artifactsexpire_in) | kept forever | 30 days |
+| **Setting**                                                                                | **GitLab.com** | **On-Prem GitLab Versions** |
+|--------------------------------------------------------------------------------------------|----------------|-----------------------------|
+| Artifacts [expiry time](https://docs.gitlab.com/ee/ci/yaml/README.html#artifactsexpire_in) | kept forever   | 30 days                     |
 
 ### Set Artifact Expiration in _.gitlab-ci.yml_
 

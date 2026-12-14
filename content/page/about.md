@@ -15,4 +15,5 @@ Outside of work, he enjoys spending time with his family, traveling, and, of cou
 
 For a complete list of Chris's certifications, see his LinkedIn profile below:
 
+<!-- markdownlint-disable-next-line MD034 -->
 {{< linkedin-profile id="http://www.linkedin.com/in/chris-arceneaux-8903047" >}}
