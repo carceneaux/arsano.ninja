@@ -1,6 +1,6 @@
 +++
 title = "About Me"
-date = "2018-07-10T010:13:50Z"
+date = "2018-07-10T10:13:50Z"
 author = "Chris Arceneaux"
 description = ""
 +++
@@ -15,4 +15,4 @@ Outside of work, he enjoys spending time with his family, traveling, and, of cou
 
 For a complete list of Chris's certifications, see his LinkedIn profile below:
 
-<script src="//platform.linkedin.com/in.js" type="text/javascript"></script><script type="IN/MemberProfile" data-id="http://www.linkedin.com/in/chris-arceneaux-8903047" data-format="inline" data-related="false"></script>
+{{< linkedin-profile id="http://www.linkedin.com/in/chris-arceneaux-8903047" >}}
