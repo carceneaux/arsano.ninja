@@ -10,7 +10,6 @@
             <li>
                 <a href="https://www.credly.com/badges/{{ .id }}">{{ .badge_template.name }}</a>
                 {{- with .issuer.entities }} — {{ (index . 0).entity.name }}{{ end -}}
-                <small>(Issued {{ .issued_at_date }}{{ with .expires_at_date }}, expires {{ . }}{{ end }})</small>
             </li>
         {{- end -}}
     {{- end -}}
