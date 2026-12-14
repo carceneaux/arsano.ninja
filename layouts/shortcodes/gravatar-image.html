@@ -1,0 +1,5 @@
+{{- with .Site.Params.gravatar -}}
+<img src="{{ . }}" alt="Chris Arceneaux" class="gravatar-image">
+{{- else -}}
+    {{- errorf "The Gravatar image requires params.gravatar to be configured" -}}
+{{- end -}}

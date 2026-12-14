@@ -27,6 +27,9 @@ jobs:
         with:
           hugo-version: '0.172.3'
 
+      - name: Refresh Credly certifications
+        run: bash scripts/fetch-credly-certifications.sh
+
       - name: Build test site
         run: hugo --minify --config test.yml
 
