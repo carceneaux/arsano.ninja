@@ -13,14 +13,13 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7.0.1
         with:
-          submodules: true
           fetch-depth: 0
 
       - name: Markdown lint
-        uses: articulate/actions-markdownlint@v1.1.0
+        uses: DavidAnson/markdownlint-cli2-action@v25
         with:
           config: .markdownlint.json
-          files: 'content/'
+          globs: 'content/**/*.md'
 
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3.3.0
