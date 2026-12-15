@@ -1,9 +1,10 @@
 ---
 title: "Veeam Portal Helper for VCFA"
-subtitle: "One-click access to the Veeam Service Provider Console from VMware Cloud Foundation Automation!"
+description: "One-click access to the Veeam Service Provider Console from VMware Cloud Foundation Automation!"
 date: 2026-12-15
-draft: true
+draft: false
 tags: ["veeam", "vspc", "vmware", "vcfa", "vcf", "9.1", "v9.1", "self-service", "sso", "python", "automation"]
+categories: ["Post"]
 slug: "veeam-portal-helper-vcfa"
 ---
 
