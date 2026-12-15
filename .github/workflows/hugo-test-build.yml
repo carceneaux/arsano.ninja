@@ -16,6 +16,12 @@ jobs:
           submodules: true
           fetch-depth: 0
 
+      - name: Markdown lint
+        uses: DavidAnson/markdownlint-cli2-action@v25
+        with:
+          config: .markdownlint.json
+          globs: 'content/**/*.md'
+
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3.3.0
         with:
