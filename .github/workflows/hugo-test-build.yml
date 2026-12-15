@@ -17,10 +17,10 @@ jobs:
           fetch-depth: 0
 
       - name: Markdown lint
-        uses: articulate/actions-markdownlint@v1.1.0
+        uses: DavidAnson/markdownlint-cli2-action@v25
         with:
           config: .markdownlint.json
-          files: 'content/'
+          globs: 'content/**/*.md'
 
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3.3.0
@@ -31,7 +31,9 @@ jobs:
         run: bash scripts/fetch-credly-certifications.sh
 
       - name: Build test site
-        run: hugo --minify --config test.yml
+        run: |
+          hugo --minify --config test.yml
+          test -f public/index.html
 
       - name: Deploy test site to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4.1.0
