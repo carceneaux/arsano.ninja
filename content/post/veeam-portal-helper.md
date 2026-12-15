@@ -105,4 +105,4 @@ Behind the scenes, the settings live in VCFA as Runtime Defined Entities owned b
 
 This project enables an easy method to provide continuity for current tenants already familiar with Veeam self-service. The hardest part is configuring SSO, if not in place already. The project also includes a **troubleshooting guide** that covers the usual suspects to help you get up and running quickly. Make sure to check it out if you encounter any issues.
 
-The source, documentation and releases are all on [VeeamHub](https://github.com/VeeamHub/veeam-service-for-vcfa). If you have questions or feedback regarding this service, feel free to [create an issue](https://github.com/VeeamHub/veeam-service-for-vcfa/issues/new/choose) in GitHub.
+The documentation and releases are all on [VeeamHub](https://github.com/VeeamHub/veeam-service-for-vcfa). If you have questions or feedback regarding this service, feel free to [create an issue](https://github.com/VeeamHub/veeam-service-for-vcfa/issues/new/choose) in GitHub.
