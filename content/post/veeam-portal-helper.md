@@ -62,14 +62,16 @@ A new tab avoids all of that and is still pretty seamless.
 
 Grab the `.tar` and its `.sha256` file from the [latest release](https://github.com/VeeamHub/veeam-service-for-vcfa/releases/latest). I HIGHLY recommend checking the download before installing it.
 
-**Bash (macOS/Linux): Copy/Paste code below**
+### Bash (macOS/Linux): Copy/Paste code below
+
 - Verifies the package against its SHA-256 file. The output ends with `OK`.
 
 ```bash
 shasum -a 256 -c veeam-portal-helper-0.1.0.0.38.tar.sha256
 ```
 
-**PowerShell: Copy/Paste code below**
+### PowerShell: Copy/Paste code below
+
 - Same check on Windows. The output is `True`.
 
 ```powershell
