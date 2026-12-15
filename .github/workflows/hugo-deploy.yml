@@ -34,7 +34,9 @@ jobs:
         run: bash scripts/fetch-credly-certifications.sh
 
       - name: Build Hugo
-        run: hugo --minify --config config.yml
+        run: |
+          hugo --minify --config config.yml
+          test -f public/index.html
 
       - name: Deploy site to AWS
         uses: reggionick/s3-deploy@v4.0.0

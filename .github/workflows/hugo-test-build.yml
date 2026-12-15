@@ -13,6 +13,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7.0.1
         with:
+          submodules: true
           fetch-depth: 0
 
       - name: Markdown lint
@@ -30,7 +31,9 @@ jobs:
         run: bash scripts/fetch-credly-certifications.sh
 
       - name: Build test site
-        run: hugo --minify --config test.yml
+        run: |
+          hugo --minify --config test.yml
+          test -f public/index.html
 
       - name: Deploy test site to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4.1.0
