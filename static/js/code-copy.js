@@ -37,9 +37,11 @@
 
     document.querySelectorAll('.post-content pre > code').forEach(function (code) {
         var pre = code.parentElement;
+        var container = document.createElement('div');
         var button = document.createElement('button');
         var resetTimer;
 
+        container.className = 'code-copy-container';
         button.className = 'code-copy-button';
         button.type = 'button';
         button.textContent = 'Copy';
@@ -59,7 +61,8 @@
             });
         });
 
-        pre.classList.add('has-copy-button');
-        pre.appendChild(button);
+        pre.parentElement.insertBefore(container, pre);
+        container.appendChild(pre);
+        container.appendChild(button);
     });
 })();
