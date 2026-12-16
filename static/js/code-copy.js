@@ -46,6 +46,7 @@
         button.type = 'button';
         button.textContent = 'Copy';
         button.setAttribute('aria-label', 'Copy code to clipboard');
+        button.setAttribute('aria-live', 'polite');
 
         button.addEventListener('click', function () {
             clearTimeout(resetTimer);
