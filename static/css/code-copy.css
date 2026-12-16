@@ -1,0 +1,27 @@
+.code-copy-container {
+    position: relative;
+}
+
+.code-copy-button {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    padding: 4px 9px;
+    border: 1px solid #b8b6ac;
+    border-radius: 3px;
+    background-color: #fff;
+    color: #303030;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.code-copy-button:hover {
+    background-color: #f1f0ea;
+}
+
+.code-copy-button:focus-visible {
+    outline: 2px solid #303030;
+    outline-offset: 2px;
+}
