@@ -30,10 +30,8 @@ Here's what you can install today:
 
 - **[Autodeploy for VSPC](https://github.com/BaptisteTellier/autodeploy-vspc)** by Baptiste Tellier
   - Build, deploy, and manage Veeam Software Appliances for your tenants
-  - Requires VSPC 9.4 or later
 - **[Autotask PSA](https://github.com/jolson-veeam/vspc-autotask-plugin)** by Jared Olson
   - Map companies, bill measured usage to Autotask contracts, and open/close tickets from VSPC alarms
-  - Requires VSPC 9.2 or later
 - **[Report Builder](https://github.com/VeeamHub/vspc-report-builder)** by yours truly
   - Build custom reports using VSPC REST API data
 
