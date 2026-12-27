@@ -9,7 +9,7 @@ categories: ["Post"]
 
 **NOTE:** This is a community project hosted on VeeamHub, not an officially supported Veeam product.
 
-One of the first scripts I wrote after joining Veeam produced a license usage report. Years later, [I rewrote it](https://github.com/VeeamHub/powershell/tree/master/VSPC-UsageReport) to use the Veeam Service Provider Console (VSPC) REST API. More reporting scripts followed, covering [storage usage](https://github.com/VeeamHub/powershell/tree/master/VSPC-StorageReport) and [VMware Cloud Director backups](https://community.veeam.com/yara-and-script-library-67/new-improved-veeam-usage-report-for-vmware-cloud-director-6319).
+One of the first scripts I wrote after joining Veeam produced a license usage report. Years later, [I rewrote it](https://github.com/VeeamHub/powershell/tree/master/VSPC-UsageReport) to use the Veeam Service Provider Console (VSPC) REST API. More reporting scripts followed, covering [storage usage](https://github.com/VeeamHub/powershell/tree/master/VSPC-StorageReport) and [multi-tenant hypervisor backups](https://github.com/VeeamHub/powershell/tree/master/VSPC-HostedUsage).
 
 I may have a thing for reports... 😊
 
@@ -53,7 +53,7 @@ The built-in templates are read-only, but you can copy one to **My Templates** a
 
 ## Requirements
 
-- Veeam Service Provider Console [CHRIS: which version(s)? The Plugin Manager post says 9.4.]
+- Veeam Service Provider Console 9.4
 - An account with the **Portal Administrator** role
 - An SMTP server, if you want to email reports
 
@@ -83,13 +83,11 @@ On the **Reports** page, click **New** and follow the wizard:
 
 Then select your report and click **Run Now** to see the results.
 
-[CHRIS: a screenshot of the Metrics step or the Reports page would fit well here.]
+![Screenshot of the Report Builder]({{< siteurl >}}images/report-builder-screenshot.png)
 
 ### Setting up email
 
 By default, Report Builder uses the SMTP server you've already configured in VSPC. VSPC doesn't share its SMTP password with plugins, though. If your server requires a sign-in, enter the password on the **Settings** page.
-
-**Note:** If VSPC signs in to your SMTP server with OAuth 2.0, you'll need to configure a different SMTP server in **Settings** as Report Builder doesn't support OAuth yet.
 
 ## Final thoughts
 
