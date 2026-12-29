@@ -1,7 +1,7 @@
 ---
 title: "Automated Upgrade to Veeam v13.2"
 description: "Easy PowerShell script to upgrade Veeam Backup & Replication!"
-date: 2026-12-28
+date: 2026-12-29
 draft: false
 tags: ["veeam", "powershell", "powershell 7", "13.2", "v13.2", "automation", "unattended", "upgrade", "vbr", "em", "cloud connect", "vcsp"]
 categories: ["Post"]
